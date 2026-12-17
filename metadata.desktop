@@ -1,0 +1,9 @@
+[SddmGreeterTheme]
+Name=Revelation
+Description=Tema Revelation
+Author=qu4s4r
+Type=sddm-theme
+Screenshot=preview.jpg
+MainScript=Main.qml
+ConfigFile=theme.conf
+QtVersion=6
